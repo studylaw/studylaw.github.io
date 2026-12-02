@@ -1,9 +1,31 @@
 {
- "date": "2026-11-01",
+ "date": "2026-12-02",
  "checked": 2400,
- "changed": 0,
- "errors": 726,
- "covered_total": 1674,
- "remaining": 2245,
- "diffs": []
+ "changed": 3,
+ "errors": 1503,
+ "covered_total": 2469,
+ "remaining": 1450,
+ "diffs": [
+  {
+   "id": 4371,
+   "title": "中华人民共和国监狱法",
+   "old": "有效",
+   "new": "已修改",
+   "sxx": "2"
+  },
+  {
+   "id": 4372,
+   "title": "中华人民共和国监狱法",
+   "old": "尚未生效",
+   "new": "有效",
+   "sxx": "3"
+  },
+  {
+   "id": 5020,
+   "title": "中华人民共和国律师法",
+   "old": "有效",
+   "new": "已修改",
+   "sxx": "2"
+  }
+ ]
 }
