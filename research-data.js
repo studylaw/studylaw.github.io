@@ -1,6 +1,6 @@
 // AI 版权诉讼观察 · 数据文件（每月更新只需替换本文件）
 // 数据口径：张力案精选（案例地图 v1 + AI Lawsuit Tracker 2026-10 + 公开报道交叉核实）
-window.RS_META = { updated: '2026-10-16', source: 'AI Lawsuit Tracker / 人民法院案例库 / 公开报道', note: '标〔核〕处建议使用前核对判决原文' };
+window.RS_META = { updated: '2026-12-02', source: 'AI Lawsuit Tracker / 人民法院案例库 / 公开报道', note: '标〔核〕处建议使用前核对判决原文' };
 
 // 张力案全录：tracker 版权类张力案件自动收录（每月脚本追加新案；人工精读后升入精选 RS_CASES）
 window.RS_AUTO = [
@@ -1659,6 +1659,448 @@ window.RS_AUTO = [
   "significance": "—",
   "auto": true,
   "source": "https://ailawsuittracker.com/cases/s-v-taubel-legal-ai-generated-image-authorship-case-10-c-13-2023/"
+ },
+ {
+  "id": "auto-2026-12-01",
+  "title": "ani-v-openai-delhi-high-court-cs-comm-1028-2024",
+  "country": "其他",
+  "court": "",
+  "case_no": "",
+  "filed": "",
+  "status": "",
+  "damages": "—",
+  "issues": [
+   "自动收录"
+  ],
+  "brief": "〔自动收录 · 待人工精读〕AI Lawsuit Tracker 本月新增版权类案件，要点与意义待复核后并入精选。",
+  "holding": "—",
+  "significance": "—",
+  "source": "https://ailawsuittracker.com/cases/ani-v-openai-delhi-high-court-cs-comm-1028-2024/"
+ },
+ {
+  "id": "auto-2026-12-02",
+  "title": "boligportal-v-redata-denmark",
+  "country": "其他",
+  "court": "",
+  "case_no": "",
+  "filed": "",
+  "status": "",
+  "damages": "—",
+  "issues": [
+   "自动收录"
+  ],
+  "brief": "〔自动收录 · 待人工精读〕AI Lawsuit Tracker 本月新增版权类案件，要点与意义待复核后并入精选。",
+  "holding": "—",
+  "significance": "—",
+  "source": "https://ailawsuittracker.com/cases/boligportal-v-redata-denmark/"
+ },
+ {
+  "id": "auto-2026-12-03",
+  "title": "boone-newsmedia-inc-v-microsoft-corporation-3-26-cv-00950",
+  "country": "其他",
+  "court": "",
+  "case_no": "",
+  "filed": "",
+  "status": "",
+  "damages": "—",
+  "issues": [
+   "自动收录"
+  ],
+  "brief": "〔自动收录 · 待人工精读〕AI Lawsuit Tracker 本月新增版权类案件，要点与意义待复核后并入精选。",
+  "holding": "—",
+  "significance": "—",
+  "source": "https://ailawsuittracker.com/cases/boone-newsmedia-inc-v-microsoft-corporation-3-26-cv-00950/"
+ },
+ {
+  "id": "auto-2026-12-04",
+  "title": "cambronne-inc-v-spacex-super-intelligence-corp-3-26-cv-13187",
+  "country": "其他",
+  "court": "",
+  "case_no": "",
+  "filed": "",
+  "status": "",
+  "damages": "—",
+  "issues": [
+   "自动收录"
+  ],
+  "brief": "〔自动收录 · 待人工精读〕AI Lawsuit Tracker 本月新增版权类案件，要点与意义待复核后并入精选。",
+  "holding": "—",
+  "significance": "—",
+  "source": "https://ailawsuittracker.com/cases/cambronne-inc-v-spacex-super-intelligence-corp-3-26-cv-13187/"
+ },
+ {
+  "id": "auto-2026-12-05",
+  "title": "chicken-soup-for-the-soul-llc-v-spacex-super-intelligence-co",
+  "country": "其他",
+  "court": "",
+  "case_no": "",
+  "filed": "",
+  "status": "",
+  "damages": "—",
+  "issues": [
+   "自动收录"
+  ],
+  "brief": "〔自动收录 · 待人工精读〕AI Lawsuit Tracker 本月新增版权类案件，要点与意义待复核后并入精选。",
+  "holding": "—",
+  "significance": "—",
+  "source": "https://ailawsuittracker.com/cases/chicken-soup-for-the-soul-llc-v-spacex-super-intelligence-corp-3-26-cv-13188/"
+ },
+ {
+  "id": "auto-2026-12-06",
+  "title": "chloe-sabourin-v-meta-platforms-quebec",
+  "country": "其他",
+  "court": "",
+  "case_no": "",
+  "filed": "",
+  "status": "",
+  "damages": "—",
+  "issues": [
+   "自动收录"
+  ],
+  "brief": "〔自动收录 · 待人工精读〕AI Lawsuit Tracker 本月新增版权类案件，要点与意义待复核后并入精选。",
+  "holding": "—",
+  "significance": "—",
+  "source": "https://ailawsuittracker.com/cases/chloe-sabourin-v-meta-platforms-quebec/"
+ },
+ {
+  "id": "auto-2026-12-07",
+  "title": "cognella-inc-v-spacex-super-intelligence-corp-3-26-cv-13189",
+  "country": "其他",
+  "court": "",
+  "case_no": "",
+  "filed": "",
+  "status": "",
+  "damages": "—",
+  "issues": [
+   "自动收录"
+  ],
+  "brief": "〔自动收录 · 待人工精读〕AI Lawsuit Tracker 本月新增版权类案件，要点与意义待复核后并入精选。",
+  "holding": "—",
+  "significance": "—",
+  "source": "https://ailawsuittracker.com/cases/cognella-inc-v-spacex-super-intelligence-corp-3-26-cv-13189/"
+ },
+ {
+  "id": "auto-2026-12-08",
+  "title": "daily-news-lp-v-brave-software-inc-1-26-cv-09554",
+  "country": "其他",
+  "court": "",
+  "case_no": "",
+  "filed": "",
+  "status": "",
+  "damages": "—",
+  "issues": [
+   "自动收录"
+  ],
+  "brief": "〔自动收录 · 待人工精读〕AI Lawsuit Tracker 本月新增版权类案件，要点与意义待复核后并入精选。",
+  "holding": "—",
+  "significance": "—",
+  "source": "https://ailawsuittracker.com/cases/daily-news-lp-v-brave-software-inc-1-26-cv-09554/"
+ },
+ {
+  "id": "auto-2026-12-09",
+  "title": "djv-v-suddeutsche-zeitung-munich",
+  "country": "其他",
+  "court": "",
+  "case_no": "",
+  "filed": "",
+  "status": "",
+  "damages": "—",
+  "issues": [
+   "自动收录"
+  ],
+  "brief": "〔自动收录 · 待人工精读〕AI Lawsuit Tracker 本月新增版权类案件，要点与意义待复核后并入精选。",
+  "holding": "—",
+  "significance": "—",
+  "source": "https://ailawsuittracker.com/cases/djv-v-suddeutsche-zeitung-munich/"
+ },
+ {
+  "id": "auto-2026-12-10",
+  "title": "druyan-sagan-associates-inc-v-luma-ai-inc-2-26-cv-09474",
+  "country": "其他",
+  "court": "",
+  "case_no": "",
+  "filed": "",
+  "status": "",
+  "damages": "—",
+  "issues": [
+   "自动收录"
+  ],
+  "brief": "〔自动收录 · 待人工精读〕AI Lawsuit Tracker 本月新增版权类案件，要点与意义待复核后并入精选。",
+  "holding": "—",
+  "significance": "—",
+  "source": "https://ailawsuittracker.com/cases/druyan-sagan-associates-inc-v-luma-ai-inc-2-26-cv-09474/"
+ },
+ {
+  "id": "auto-2026-12-11",
+  "title": "eight-mile-style-llc-v-suno-inc-3-26-cv-13399",
+  "country": "其他",
+  "court": "",
+  "case_no": "",
+  "filed": "",
+  "status": "",
+  "damages": "—",
+  "issues": [
+   "自动收录"
+  ],
+  "brief": "〔自动收录 · 待人工精读〕AI Lawsuit Tracker 本月新增版权类案件，要点与意义待复核后并入精选。",
+  "holding": "—",
+  "significance": "—",
+  "source": "https://ailawsuittracker.com/cases/eight-mile-style-llc-v-suno-inc-3-26-cv-13399/"
+ },
+ {
+  "id": "auto-2026-12-12",
+  "title": "elvis-presley-enterprises-llc-v-suno-inc-3-26-cv-13398",
+  "country": "其他",
+  "court": "",
+  "case_no": "",
+  "filed": "",
+  "status": "",
+  "damages": "—",
+  "issues": [
+   "自动收录"
+  ],
+  "brief": "〔自动收录 · 待人工精读〕AI Lawsuit Tracker 本月新增版权类案件，要点与意义待复核后并入精选。",
+  "holding": "—",
+  "significance": "—",
+  "source": "https://ailawsuittracker.com/cases/elvis-presley-enterprises-llc-v-suno-inc-3-26-cv-13398/"
+ },
+ {
+  "id": "auto-2026-12-13",
+  "title": "federation-of-indian-publishers-v-openai-delhi-high-court",
+  "country": "其他",
+  "court": "",
+  "case_no": "",
+  "filed": "",
+  "status": "",
+  "damages": "—",
+  "issues": [
+   "自动收录"
+  ],
+  "brief": "〔自动收录 · 待人工精读〕AI Lawsuit Tracker 本月新增版权类案件，要点与意义待复核后并入精选。",
+  "holding": "—",
+  "significance": "—",
+  "source": "https://ailawsuittracker.com/cases/federation-of-indian-publishers-v-openai-delhi-high-court/"
+ },
+ {
+  "id": "auto-2026-12-14",
+  "title": "folha-de-s-paulo-v-openai-brazil",
+  "country": "其他",
+  "court": "",
+  "case_no": "",
+  "filed": "",
+  "status": "",
+  "damages": "—",
+  "issues": [
+   "自动收录"
+  ],
+  "brief": "〔自动收录 · 待人工精读〕AI Lawsuit Tracker 本月新增版权类案件，要点与意义待复核后并入精选。",
+  "holding": "—",
+  "significance": "—",
+  "source": "https://ailawsuittracker.com/cases/folha-de-s-paulo-v-openai-brazil/"
+ },
+ {
+  "id": "auto-2026-12-15",
+  "title": "koda-v-suno-denmark",
+  "country": "其他",
+  "court": "",
+  "case_no": "",
+  "filed": "",
+  "status": "",
+  "damages": "—",
+  "issues": [
+   "自动收录"
+  ],
+  "brief": "〔自动收录 · 待人工精读〕AI Lawsuit Tracker 本月新增版权类案件，要点与意义待复核后并入精选。",
+  "holding": "—",
+  "significance": "—",
+  "source": "https://ailawsuittracker.com/cases/koda-v-suno-denmark/"
+ },
+ {
+  "id": "auto-2026-12-16",
+  "title": "li-v-liu-beijing-internet-court-ai-image-copyright",
+  "country": "其他",
+  "court": "",
+  "case_no": "",
+  "filed": "",
+  "status": "",
+  "damages": "—",
+  "issues": [
+   "自动收录"
+  ],
+  "brief": "〔自动收录 · 待人工精读〕AI Lawsuit Tracker 本月新增版权类案件，要点与意义待复核后并入精选。",
+  "holding": "—",
+  "significance": "—",
+  "source": "https://ailawsuittracker.com/cases/li-v-liu-beijing-internet-court-ai-image-copyright/"
+ },
+ {
+  "id": "auto-2026-12-17",
+  "title": "penguin-random-house-v-openai-coconut-the-little-dragon",
+  "country": "其他",
+  "court": "",
+  "case_no": "",
+  "filed": "",
+  "status": "",
+  "damages": "—",
+  "issues": [
+   "自动收录"
+  ],
+  "brief": "〔自动收录 · 待人工精读〕AI Lawsuit Tracker 本月新增版权类案件，要点与意义待复核后并入精选。",
+  "holding": "—",
+  "significance": "—",
+  "source": "https://ailawsuittracker.com/cases/penguin-random-house-v-openai-coconut-the-little-dragon/"
+ },
+ {
+  "id": "auto-2026-12-18",
+  "title": "pictoright-v-meta-platforms-amsterdam",
+  "country": "其他",
+  "court": "",
+  "case_no": "",
+  "filed": "",
+  "status": "",
+  "damages": "—",
+  "issues": [
+   "自动收录"
+  ],
+  "brief": "〔自动收录 · 待人工精读〕AI Lawsuit Tracker 本月新增版权类案件，要点与意义待复核后并入精选。",
+  "holding": "—",
+  "significance": "—",
+  "source": "https://ailawsuittracker.com/cases/pictoright-v-meta-platforms-amsterdam/"
+ },
+ {
+  "id": "auto-2026-12-19",
+  "title": "rti-and-medusa-film-v-perplexity-ai-rome",
+  "country": "其他",
+  "court": "",
+  "case_no": "",
+  "filed": "",
+  "status": "",
+  "damages": "—",
+  "issues": [
+   "自动收录"
+  ],
+  "brief": "〔自动收录 · 待人工精读〕AI Lawsuit Tracker 本月新增版权类案件，要点与意义待复核后并入精选。",
+  "holding": "—",
+  "significance": "—",
+  "source": "https://ailawsuittracker.com/cases/rti-and-medusa-film-v-perplexity-ai-rome/"
+ },
+ {
+  "id": "auto-2026-12-20",
+  "title": "shanghai-cultural-development-v-hangzhou-intelligent-technol",
+  "country": "其他",
+  "court": "",
+  "case_no": "",
+  "filed": "",
+  "status": "",
+  "damages": "—",
+  "issues": [
+   "自动收录"
+  ],
+  "brief": "〔自动收录 · 待人工精读〕AI Lawsuit Tracker 本月新增版权类案件，要点与意义待复核后并入精选。",
+  "holding": "—",
+  "significance": "—",
+  "source": "https://ailawsuittracker.com/cases/shanghai-cultural-development-v-hangzhou-intelligent-technology-ultraman-lora/"
+ },
+ {
+  "id": "auto-2026-12-21",
+  "title": "sne-sgdl-snac-v-meta-platforms-paris",
+  "country": "其他",
+  "court": "",
+  "case_no": "",
+  "filed": "",
+  "status": "",
+  "damages": "—",
+  "issues": [
+   "自动收录"
+  ],
+  "brief": "〔自动收录 · 待人工精读〕AI Lawsuit Tracker 本月新增版权类案件，要点与意义待复核后并入精选。",
+  "holding": "—",
+  "significance": "—",
+  "source": "https://ailawsuittracker.com/cases/sne-sgdl-snac-v-meta-platforms-paris/"
+ },
+ {
+  "id": "auto-2026-12-22",
+  "title": "the-new-york-times-company-v-brave-software-inc-1-26-cv-0954",
+  "country": "其他",
+  "court": "",
+  "case_no": "",
+  "filed": "",
+  "status": "",
+  "damages": "—",
+  "issues": [
+   "自动收录"
+  ],
+  "brief": "〔自动收录 · 待人工精读〕AI Lawsuit Tracker 本月新增版权类案件，要点与意义待复核后并入精选。",
+  "holding": "—",
+  "significance": "—",
+  "source": "https://ailawsuittracker.com/cases/the-new-york-times-company-v-brave-software-inc-1-26-cv-09549/"
+ },
+ {
+  "id": "auto-2026-12-23",
+  "title": "trinidad-v-anthropic-pbc-3-25-cv-06327",
+  "country": "其他",
+  "court": "",
+  "case_no": "",
+  "filed": "",
+  "status": "",
+  "damages": "—",
+  "issues": [
+   "自动收录"
+  ],
+  "brief": "〔自动收录 · 待人工精读〕AI Lawsuit Tracker 本月新增版权类案件，要点与意义待复核后并入精选。",
+  "holding": "—",
+  "significance": "—",
+  "source": "https://ailawsuittracker.com/cases/trinidad-v-anthropic-pbc-3-25-cv-06327/"
+ },
+ {
+  "id": "auto-2026-12-24",
+  "title": "voice-actor-v-youtube-creator-berlin-ai-voice",
+  "country": "其他",
+  "court": "",
+  "case_no": "",
+  "filed": "",
+  "status": "",
+  "damages": "—",
+  "issues": [
+   "自动收录"
+  ],
+  "brief": "〔自动收录 · 待人工精读〕AI Lawsuit Tracker 本月新增版权类案件，要点与意义待复核后并入精选。",
+  "holding": "—",
+  "significance": "—",
+  "source": "https://ailawsuittracker.com/cases/voice-actor-v-youtube-creator-berlin-ai-voice/"
+ },
+ {
+  "id": "auto-2026-12-25",
+  "title": "yuewen-group-ai-lora-training-case-shanghai",
+  "country": "其他",
+  "court": "",
+  "case_no": "",
+  "filed": "",
+  "status": "",
+  "damages": "—",
+  "issues": [
+   "自动收录"
+  ],
+  "brief": "〔自动收录 · 待人工精读〕AI Lawsuit Tracker 本月新增版权类案件，要点与意义待复核后并入精选。",
+  "holding": "—",
+  "significance": "—",
+  "source": "https://ailawsuittracker.com/cases/yuewen-group-ai-lora-training-case-shanghai/"
+ },
+ {
+  "id": "auto-2026-12-26",
+  "title": "zhou-v-beijing-technology-company-beijing-internet-court",
+  "country": "其他",
+  "court": "",
+  "case_no": "",
+  "filed": "",
+  "status": "",
+  "damages": "—",
+  "issues": [
+   "自动收录"
+  ],
+  "brief": "〔自动收录 · 待人工精读〕AI Lawsuit Tracker 本月新增版权类案件，要点与意义待复核后并入精选。",
+  "holding": "—",
+  "significance": "—",
+  "source": "https://ailawsuittracker.com/cases/zhou-v-beijing-technology-company-beijing-internet-court/"
  }
 ];
 
